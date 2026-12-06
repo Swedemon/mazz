@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261205-220854-ct2o",
+      "title": "Ebs Nine",
+      "commanders": [
+        "Ebs Nine"
+      ],
+      "guild": {
+        "id": "1D589CCE-656C-ED11-8465-02315AB41281",
+        "name": "Meter Monkeys",
+        "tag": "PUMP"
+      },
+      "dateStart": "2026-12-06T03:08:54.000Z",
+      "dateEnd": "2026-12-06T04:02:44.754Z",
+      "dateLabel": "12/5/2026, 10:08:54 PM - 12/5/2026, 11:02:44 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261205-220854-ct2o",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 34,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 2,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 32,
+        "avgEnemySize": 40
+      }
+    },
+    {
       "id": "20261123-211601-eqld",
       "title": "Incredible Bloodiee, Sofa King Bloodiee",
       "commanders": [
