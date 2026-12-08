@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261207-215544-52l8",
+      "title": "Ebs Nine",
+      "commanders": [
+        "Ebs Nine"
+      ],
+      "guild": {
+        "id": "1D589CCE-656C-ED11-8465-02315AB41281",
+        "name": "Meter Monkeys",
+        "tag": "PUMP"
+      },
+      "dateStart": "2026-12-08T02:55:44.000Z",
+      "dateEnd": "2026-12-08T03:49:22.178Z",
+      "dateLabel": "12/7/2026, 9:55:44 PM - 12/7/2026, 10:49:22 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261207-215544-52l8",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 27,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 31,
+        "avgEnemySize": 37
+      }
+    },
     {
       "id": "20261205-220854-ct2o",
       "title": "Ebs Nine",
