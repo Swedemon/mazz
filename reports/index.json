@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261208-220950-61em",
+      "title": "Strikey M",
+      "commanders": [
+        "Strikey M"
+      ],
+      "guild": {
+        "id": "00319855-0ADE-E511-80D4-E4115BEBA648",
+        "name": "Didnt Even Dodge",
+        "tag": "DED"
+      },
+      "dateStart": "2026-12-09T03:09:50.000Z",
+      "dateEnd": "2026-12-09T03:57:41.788Z",
+      "dateLabel": "12/8/2026, 10:09:50 PM - 12/8/2026, 10:57:41 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261208-220950-61em",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 31,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 37,
+        "avgEnemySize": 39
+      }
+    },
+    {
       "id": "20261207-215544-52l8",
       "title": "Ebs Nine",
       "commanders": [
