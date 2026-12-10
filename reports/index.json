@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261209-185845-f4ws",
+      "title": "Fissuris False",
+      "commanders": [
+        "Fissuris False"
+      ],
+      "guild": {
+        "id": "3118BA8D-5B4F-E611-80D4-E4115BEBA648",
+        "name": "Dragons Of Draezor",
+        "tag": "DD"
+      },
+      "dateStart": "2026-12-09T23:58:45.000Z",
+      "dateEnd": "2026-12-10T01:00:59.265Z",
+      "dateLabel": "12/9/2026, 6:58:45 PM - 12/9/2026, 8:00:59 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261209-185845-f4ws",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 0.5294117647058824,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 9,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 8,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 40,
+        "avgEnemySize": 48
+      }
+    },
+    {
       "id": "20261208-220950-61em",
       "title": "Strikey M",
       "commanders": [
