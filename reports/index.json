@@ -9,6 +9,50 @@
   },
   "entries": [
     {
+      "id": "20261215-214345-x9av",
+      "title": "No Stab Allowed",
+      "commanders": [
+        "No Stab Allowed"
+      ],
+      "guild": {
+        "id": "00319855-0ADE-E511-80D4-E4115BEBA648",
+        "name": "Didnt Even Dodge",
+        "tag": "DED"
+      },
+      "dateStart": "2026-12-16T02:43:45.000Z",
+      "dateEnd": "2026-12-16T03:41:57.386Z",
+      "dateLabel": "12/15/2026, 9:43:45 PM - 12/15/2026, 10:41:57 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261215-214345-x9av",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 0.8,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 7,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 5,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 4,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 32,
+        "avgEnemySize": 52
+      }
+    },
+    {
       "id": "20261209-185845-f4ws",
       "title": "Fissuris False",
       "commanders": [
