@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261218-211529-dn82",
+      "title": "No Stab Allowed",
+      "commanders": [
+        "No Stab Allowed"
+      ],
+      "guild": {
+        "id": "00319855-0ADE-E511-80D4-E4115BEBA648",
+        "name": "Didnt Even Dodge",
+        "tag": "DED"
+      },
+      "dateStart": "2026-12-19T02:15:29.000Z",
+      "dateEnd": "2026-12-19T03:32:29.270Z",
+      "dateLabel": "12/18/2026, 9:15:29 PM - 12/18/2026, 10:32:29 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261218-211529-dn82",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 16,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 32,
+        "avgEnemySize": 53
+      }
+    },
+    {
       "id": "20261216-220212-v36j",
       "title": "No Stab Allowed",
       "commanders": [
