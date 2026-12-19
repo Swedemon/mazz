@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261219-162025-kf1x",
+      "title": "Jul The Nineth",
+      "commanders": [
+        "Jul The Nineth"
+      ],
+      "guild": {
+        "id": "00319855-0ADE-E511-80D4-E4115BEBA648",
+        "name": "Didnt Even Dodge",
+        "tag": "DED"
+      },
+      "dateStart": "2026-12-19T21:20:25.000Z",
+      "dateEnd": "2026-12-19T22:53:20.088Z",
+      "dateLabel": "12/19/2026, 4:20:25 PM - 12/19/2026, 5:53:20 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261219-162025-kf1x",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 63
+      }
+    },
+    {
       "id": "20261219-092700-fi3c",
       "title": "Jul The Nineth",
       "commanders": [
