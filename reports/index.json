@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261219-092700-fi3c",
+      "title": "Jul The Nineth",
+      "commanders": [
+        "Jul The Nineth"
+      ],
+      "guild": {
+        "id": "5B4112FA-346B-F011-81AB-F50023EE1BF3",
+        "name": "Core Trinta",
+        "tag": "CORE"
+      },
+      "dateStart": "2026-12-19T14:27:00.000Z",
+      "dateEnd": "2026-12-19T15:12:16.023Z",
+      "dateLabel": "12/19/2026, 9:27:00 AM - 12/19/2026, 10:12:16 AM",
+      "url": "https://swedemon.github.io/mazz/?report=20261219-092700-fi3c",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 81
+      }
+    },
+    {
       "id": "20261218-211529-dn82",
       "title": "No Stab Allowed",
       "commanders": [
