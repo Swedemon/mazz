@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261222-220625-qopb",
+      "title": "No Stab Allowed",
+      "commanders": [
+        "No Stab Allowed"
+      ],
+      "guild": {
+        "id": "00319855-0ADE-E511-80D4-E4115BEBA648",
+        "name": "Didnt Even Dodge",
+        "tag": "DED"
+      },
+      "dateStart": "2026-12-23T03:06:25.000Z",
+      "dateEnd": "2026-12-23T04:04:28.949Z",
+      "dateLabel": "12/22/2026, 10:06:25 PM - 12/22/2026, 11:04:28 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261222-220625-qopb",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 26,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 56
+      }
+    },
+    {
       "id": "20261219-162025-kf1x",
       "title": "Jul The Nineth",
       "commanders": [
