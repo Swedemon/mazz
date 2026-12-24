@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261224-141537-ayo3",
+      "title": "Jul The Nineth",
+      "commanders": [
+        "Jul The Nineth"
+      ],
+      "guild": {
+        "id": "5B4112FA-346B-F011-81AB-F50023EE1BF3",
+        "name": "Core Trinta",
+        "tag": "CORE"
+      },
+      "dateStart": "2026-12-24T19:15:37.000Z",
+      "dateEnd": "2026-12-24T20:06:15.957Z",
+      "dateLabel": "12/24/2026, 2:15:37 PM - 12/24/2026, 3:06:15 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261224-141537-ayo3",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 36,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 31,
+        "avgEnemySize": 39
+      }
+    },
+    {
       "id": "20261223-193301-uxa4",
       "title": "Fissuris False",
       "commanders": [
