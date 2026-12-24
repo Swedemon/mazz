@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261223-193301-uxa4",
+      "title": "Fissuris False",
+      "commanders": [
+        "Fissuris False"
+      ],
+      "guild": {
+        "id": "3118BA8D-5B4F-E611-80D4-E4115BEBA648",
+        "name": "Dragons Of Draezor",
+        "tag": "DD"
+      },
+      "dateStart": "2026-12-24T00:33:01.000Z",
+      "dateEnd": "2026-12-24T01:19:54.295Z",
+      "dateLabel": "12/23/2026, 7:33:01 PM - 12/23/2026, 8:19:54 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261223-193301-uxa4",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 18,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 38,
+        "avgEnemySize": 61
+      }
+    },
+    {
       "id": "20261222-220625-qopb",
       "title": "No Stab Allowed",
       "commanders": [
