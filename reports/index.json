@@ -9,6 +9,29 @@
   },
   "entries": [
     {
+      "id": "20261225-222527-qbb7",
+      "title": "Jmbrage",
+      "commanders": [
+        "Jmbrage"
+      ],
+      "guild": {
+        "id": "203C51CC-BAA9-EE11-BA1F-124BD09C5957",
+        "name": "The Unemployed Blob",
+        "tag": "TUB"
+      },
+      "dateStart": "2026-12-26T03:25:27.000Z",
+      "dateEnd": "2026-12-26T03:52:34.810Z",
+      "dateLabel": "12/25/2026, 10:25:27 PM - 12/25/2026, 10:52:34 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261225-222527-qbb7",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": null,
+        "mapSlices": [],
+        "avgSquadSize": 0,
+        "avgEnemySize": 0
+      }
+    },
+    {
       "id": "20261224-141537-ayo3",
       "title": "Jul The Nineth",
       "commanders": [
