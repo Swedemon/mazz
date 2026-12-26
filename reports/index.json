@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261225-215308-aage",
+      "title": "Jmbrage",
+      "commanders": [
+        "Jmbrage"
+      ],
+      "guild": {
+        "id": "203C51CC-BAA9-EE11-BA1F-124BD09C5957",
+        "name": "The Unemployed Blob",
+        "tag": "TUB"
+      },
+      "dateStart": "2026-12-26T02:53:08.000Z",
+      "dateEnd": "2026-12-26T03:52:34.810Z",
+      "dateLabel": "12/25/2026, 9:53:08 PM - 12/25/2026, 10:52:34 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261225-215308-aage",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 26,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 27,
+        "avgEnemySize": 55
+      }
+    },
+    {
       "id": "20261225-222527-qbb7",
       "title": "Jmbrage",
       "commanders": [
