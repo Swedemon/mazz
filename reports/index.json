@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.37.1"
   },
   "entries": [
+    {
+      "id": "20261230-113154-b3wp",
+      "title": "Just Blackarps",
+      "commanders": [
+        "Just Blackarps"
+      ],
+      "guild": {
+        "id": "203C51CC-BAA9-EE11-BA1F-124BD09C5957",
+        "name": "The Unemployed Blob",
+        "tag": "TUB"
+      },
+      "dateStart": "2026-12-30T16:31:54.000Z",
+      "dateEnd": "2026-12-30T17:51:31.918Z",
+      "dateLabel": "12/30/2026, 11:31:54 AM - 12/30/2026, 12:51:31 PM",
+      "url": "https://swedemon.github.io/mazz/?report=20261230-113154-b3wp",
+      "publishedBy": "Swedemon",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 12,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 25
+      }
+    },
     {
       "id": "20261230-113154-hff7",
       "title": "Just Blackarps",
